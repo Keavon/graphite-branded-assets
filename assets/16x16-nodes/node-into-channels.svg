@@ -4,5 +4,5 @@
 	<path class="color-a-softgray" d="M12,5L15,5L15,8L12,8Z" />
 	<path class="color-8-uppergray" d="M12,9L15,9L15,12L12,12Z" />
 	<path class="color-a-softgray" d="M12,14L12,13L13,13L13,14ZM14,14L14,13L15,13L15,14ZM13,15L13,14L14,14L14,15ZM12,16L12,15L13,15L13,16ZM14,16L14,15L15,15L15,16Z" />
-	<path class="color-raster" d="M1,6L5,6L5,10L1,10Z" />
+	<path class="color-graphic" d="M1,6L5,6L5,10L1,10Z" />
 </svg>

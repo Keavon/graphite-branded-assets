@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+	<path class="color-sampler-dim" d="M1,15L1,1L15,1L15,15Z" />
+	<path class="color-mix-sampler-sampler-dim-70" d="M1,1.599L1,1L15,1L15,15L1,15L1,14.401C3.624,13.459,5.5,10.949,5.5,8C5.5,5.051,3.624,2.541,1,1.599Z" />
+	<path class="color-mix-sampler-sampler-dim-35" d="M6.5,8C6.522,5.474,5.792,3.049,4.464,1L15,1L15,15L4.464,15C5.792,12.951,6.522,10.526,6.5,8Z" />
+	<path class="color-sampler" d="M7.5,8C7.5,5.612,7.291,3.273,6.89,1L15,1L15,15L6.89,15C7.291,12.727,7.5,10.388,7.5,8Z" />
+	<path class="color-mix-sampler-e-nearwhite-20" d="M8.5,8C8.5,5.612,8.709,3.273,9.11,1L15,1L15,15L9.11,15C8.709,12.727,8.5,10.388,8.5,8Z" />
+	<path class="color-mix-sampler-e-nearwhite-35" d="M9.5,8C9.478,5.474,10.208,3.049,11.536,1L15,1L15,15L11.536,15C10.208,12.951,9.478,10.526,9.5,8C9.5,8,9.5,8,9.5,8Z" />
+	<path class="color-e-nearwhite" d="M10.5,8C10.5,5.052,12.376,2.542,15,1.599L15,14.401C12.376,13.458,10.5,10.948,10.5,8Z" />
+</svg>

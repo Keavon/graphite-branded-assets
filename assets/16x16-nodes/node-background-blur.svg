@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+	<path class="color-graphic" d="M1,8C1,5.779,2.207,3.84,4,2.803L4,13.197C2.207,12.16,1,10.221,1,8Z" />
+	<path class="color-mix-graphic-dim-0-black-40" d="M5,1L15,1L15,15L5,15Z" />
+	<path class="color-mix-graphic-dim-4-dimgray-20" d="M7,13L7,3L10.318,3C11.935,4.075,13,5.913,13,8C13,10.087,11.935,11.925,10.318,13Z" />
+	<path class="color-mix-graphic-0-black-20" d="M7,13L7,3C9.761,3,12,5.239,12,8C12,10.761,9.761,13,7,13Z" />
+	<path class="color-graphic" d="M7,12L7,4C9.208,4.001,10.999,5.792,11,8C11,10.209,9.209,12,7,12Z" />
+	<path class="color-graphic" d="M5,15L5,1L15,1L15,15ZM6,2L6,14L14,14L14,2Z" />
+</svg>

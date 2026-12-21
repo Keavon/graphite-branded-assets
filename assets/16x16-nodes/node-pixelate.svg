@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+	<path class="color-graphic-dim" d="M1,8C1,4.829,3.109,2.15,6,1.29L6,14.71C3.109,13.85,1,11.171,1,8Z" />
+	<path class="color-mix-graphic-e-nearwhite-40" d="M7,3L7,1L9,1L9,3Z" />
+	<path class="color-mix-graphic-5-dullgray-5" d="M10,3L10,1L12,1L12,3Z" />
+	<path class="color-mix-graphic-e-nearwhite-65" d="M7,6L7,4L9,4L9,6Z" />
+	<path class="color-mix-graphic-a-softgray-10" d="M10,6L10,4L12,4L12,6Z" />
+	<path class="color-mix-graphic-graphic-dim-55" d="M13,6L13,4L15,4L15,6Z" />
+	<path class="color-mix-graphic-e-nearwhite-40" d="M7,9L7,7L9,7L9,9Z" />
+	<path class="color-mix-graphic-0-black-5" d="M10,9L10,7L12,7L12,9ZM7,12L7,10L9,10L9,12Z" />
+	<path class="color-mix-graphic-graphic-dim-70" d="M13,9L13,7L15,7L15,9ZM7,15L7,13L9,13L9,15Z" />
+	<path class="color-mix-graphic-graphic-dim-60" d="M10,12L10,10L12,10L12,12Z" />
+	<path class="color-mix-graphic-graphic-dim-90" d="M13,12L13,10L15,10L15,12ZM10,15L10,13L12,13L12,15Z" />
+</svg>

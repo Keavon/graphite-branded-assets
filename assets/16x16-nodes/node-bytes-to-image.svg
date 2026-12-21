@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
 	<path class="color-general-dim" d="M1,3L1,1L3,1L3,3ZM4,3L4,1L6,1L6,3ZM7,3L7,1L9,1L9,3ZM10,3L10,1L12,1L12,3Z" />
-	<path class="color-raster" d="M5,5L15,5L15,14L5,14Z" />
-	<path class="color-raster-dim" d="M5,14L5,12.38L7.5,9.68L9.167,11.48L11.667,8.06L15,11.84L15,14Z" />
+	<path class="color-sampler" d="M5,5L15,5L15,14L5,14Z" />
+	<path class="color-sampler-dim" d="M5,14L5,12.38L7.5,9.68L9.167,11.48L11.667,8.06L15,11.84L15,14Z" />
 	<path class="color-e-nearwhite" d="M6.083,7.34A1.083,1.083,0,1,1,8.25,7.34A1.083,1.083,0,1,1,6.083,7.34Z" />
 </svg>
