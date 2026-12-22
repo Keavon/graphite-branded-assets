@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+	<path class="color-7-middlegray" d="M1,1L3,1L3,9L1,9Z" />
+	<path class="color-mix-graphic-dim-7-middlegray-50" d="M3,3L5,3L5,11L3,11Z" />
+	<path class="color-graphic-dim" d="M5,4L7,4L7,12L5,12Z" />
+	<path class="color-mix-graphic-graphic-dim-50" d="M7,4L9,4L9,12L7,12Z" />
+	<path class="color-graphic" d="M9,4L11,4L11,12L9,12Z" />
+	<path class="color-mix-graphic-e-nearwhite-50" d="M11,5L13,5L13,13L11,13Z" />
+	<path class="color-e-nearwhite" d="M13,7L15,7L15,15L13,15Z" />
+</svg>

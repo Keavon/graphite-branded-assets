@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+	<path class="color-sampler-dim" d="M1,1L15,1L15,9L1,9Z" />
+	<path class="color-mix-sampler-sampler-dim-70" d="M1,2L15,2L15,9L1,9Z" />
+	<path class="color-mix-sampler-sampler-dim-35" d="M1,3L15,3L15,9L1,9Z" />
+	<path class="color-sampler" d="M1,4L15,4L15,9L1,9Z" />
+	<path class="color-mix-sampler-e-nearwhite-25" d="M1,5L15,5L15,9L1,9Z" />
+	<path class="color-mix-sampler-e-nearwhite-50" d="M1,6L15,6L15,9L1,9Z" />
+	<path class="color-mix-sampler-e-nearwhite-75" d="M1,7L15,7L15,9L1,9Z" />
+	<path class="color-e-nearwhite" d="M1,8L15,8L15,9L1,9Z" />
+	<path class="color-sampler-dim" d="M1,10L15,10L15,15L1,15Z" />
+	<path class="color-mix-sampler-sampler-dim-85" d="M2,10L15,10L15,15L2,15Z" />
+	<path class="color-mix-sampler-sampler-dim-65" d="M3,10L15,10L15,15L3,15Z" />
+	<path class="color-mix-sampler-sampler-dim-50" d="M4,10L15,10L15,15L4,15Z" />
+	<path class="color-mix-sampler-sampler-dim-30" d="M5,10L15,10L15,15L5,15Z" />
+	<path class="color-mix-sampler-sampler-dim-10" d="M6,10L15,10L15,15L6,15Z" />
+	<path class="color-mix-sampler-e-nearwhite-5" d="M7,10L15,10L15,15L7,15Z" />
+	<path class="color-mix-sampler-e-nearwhite-20" d="M8,10L15,10L15,15L8,15Z" />
+	<path class="color-mix-sampler-e-nearwhite-35" d="M9,10L15,10L15,15L9,15Z" />
+	<path class="color-mix-sampler-e-nearwhite-45" d="M10,10L15,10L15,15L10,15Z" />
+	<path class="color-mix-sampler-e-nearwhite-60" d="M11,10L15,10L15,15L11,15Z" />
+	<path class="color-mix-sampler-e-nearwhite-75" d="M12,10L15,10L15,15L12,15Z" />
+	<path class="color-mix-sampler-e-nearwhite-85" d="M13,10L15,10L15,15L13,15Z" />
+	<path class="color-e-nearwhite" d="M14,10L15,10L15,15L14,15Z" />
+</svg>
