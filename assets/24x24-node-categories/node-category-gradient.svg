@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<path class="color-sampler-dim" d="M2,6C2,4.895,2.895,4,4,4L6,4L6,20L4,20C2.895,20,2,19.105,2,18Z" />
+	<path class="color-mix-sampler-sampler-dim-35" d="M7,20L7,4L11,4L11,20Z" />
+	<path class="color-mix-sampler-e-nearwhite-35" d="M12,20L12,4L16,4L16,20Z" />
+	<path class="color-e-nearwhite" d="M17,20L17,4L19,4C20.105,4,21,4.895,21,6L21,18C21,19.105,20.105,20,19,20Z" />
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<path class="color-graphic-dim" d="M2,17L5.882,15.059L12,18.118L18.118,15.059L22,17L12,22Z" />
+	<path class="color-graphic" d="M2,12L5.882,10.059L12,13.118L18.118,10.059L22,12L12,17Z" />
+	<path class="color-general" d="M2,7L12,2L22,7L12,12Z" />
+</svg>
