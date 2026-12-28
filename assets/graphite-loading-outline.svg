@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-95 -72 422 388" fill="none" stroke="#eee" aria-hidden="true">
+	<style>
+		#loading-traces use {
+			display: none;
+		}
+
+		@media (prefers-reduced-motion: no-preference) {
+			#loading-traces:not(.downloading *) use {
+				display: inline;
+				stroke-dasharray: var(--length) calc(1000px - var(--length));
+				animation: trace-pencil 2.5s linear var(--delay) infinite;
+			}
+		}
+
+		@keyframes trace-pencil {
+			from { stroke-dashoffset: var(--length); }
+			to { stroke-dashoffset: calc(var(--length) - 1000px); }
+		}
+
+		.downloading #loading-hatching {
+			opacity: .48;
+		}
+	</style>
+
+	<defs>
+		<!-- The full silhouette clips both the hatching and the timed strokes. -->
+		<path id="loading-pencil" d="M231.2,219l-0.1-0.7c-0.9-9.4-11.2-121.4-11.2-121.9c-0.2-2.8-1.1-5.6-2.5-8.1c-0-0.1-0.1-0.2-0.1-0.3l-0.1-0.2l-0,0l-0-0l0-0L205.5,67.5L172.3,10c-3.6-6.2-10.2-10-17.3-10H65c-7.1,0-13.7,3.8-17.3,10l-45,77.9c-3.6,6.2-3.6,13.8,0,20l45,77.9c3.6,6.2,10.2,10,17.3,10h90c3.9-0,7.6-1.2,10.9-3.3l38.6,27.7c-7-2.2-14.2-3.5-21.5-3.8c-18.1-0.9-71.2-0.3-131.4,4.6c-24.7,2-36.4,7.9-35,9c3.5,3,7.6,4.2,28.2,4.1c18.3-0.1,71.7,1.9,87.8,2.9c11.4,0.7,23.4,2.9,32,3c9.2-0.1,18.4-0.8,27.5-2.1c13.7-1.9,32-5.7,36.2-10.8C230.3,225,231.5,222,231.2,219z M62.5,24.3c1.7-2.6,4.5-4.2,7.5-4.3h80c3,0.2,5.8,1.8,7.5,4.3l33.3,57.6c-5,5.2-9.3,11-12.9,17.3l-24.8,2.8L138.3,122c-7.2-0-14.4,0.8-21.4,2.5L60.8,27.3L62.5,24.3z M70,175.9c-3.1-0.2-5.8-1.8-7.5-4.3l-40-69.3c-1.4-2.7-1.4-5.9,0-8.7l26.7-46.3l59.6,103.2l0-0c0.7,1.2,1.6,2.3,2.8,3.2l30.9,22.2L70,175.9z M186.8,182.9l-57.9-41.5c6.4-1.4,12.9-2.1,19.5-2.1l14.8-20.1l24.8-2.8c3.3-5.7,7.1-11,11.5-15.8l7,70.9C198.1,170.7,190.1,175.3,186.8,182.9z M81.6,154.7c1.5,2.3,0.8,5.4-1.5,6.9c-2.3,1.5-5.4,0.8-6.9-1.5c-0.1-0.1-0.2-0.3-0.2-0.4l-35-60.6c-1.5-2.3-0.8-5.4,1.5-6.9c2.3-1.5,5.4-0.8,6.9,1.5c0.1,0.1,0.2,0.3,0.2,0.4L81.6,154.7z" />
+
+		<!-- Only the three large cutouts are traced. The narrow inset stays still. -->
+		<path id="loading-top" pathLength="1000" d="M62.5,24.3c1.7-2.6,4.5-4.2,7.5-4.3h80c3,0.2,5.8,1.8,7.5,4.3l33.3,57.6c-5,5.2-9.3,11-12.9,17.3l-24.8,2.8L138.3,122c-7.2-0-14.4,0.8-21.4,2.5L60.8,27.3L62.5,24.3z" />
+		<path id="loading-side" pathLength="1000" d="M70,175.9c-3.1-0.2-5.8-1.8-7.5-4.3l-40-69.3c-1.4-2.7-1.4-5.9,0-8.7l26.7-46.3l59.6,103.2l0-0c0.7,1.2,1.6,2.3,2.8,3.2l30.9,22.2L70,175.9z" />
+		<path id="loading-tip" pathLength="1000" d="M186.8,182.9l-57.9-41.5c6.4-1.4,12.9-2.1,19.5-2.1l14.8-20.1l24.8-2.8c3.3-5.7,7.1-11,11.5-15.8l7,70.9C198.1,170.7,190.1,175.3,186.8,182.9z" />
+
+		<clipPath id="loading-clip"><use href="#loading-pencil" /></clipPath>
+		<radialGradient id="loading-fade" cx="115" cy="114" r="201" gradientUnits="userSpaceOnUse">
+			<stop offset=".65" stop-color="#888" />
+			<stop offset="1" stop-color="#888" stop-opacity="0" />
+		</radialGradient>
+		<radialGradient id="loading-tip-fade" href="#loading-fade" cx="157" cy="137" />
+	</defs>
+
+	<!-- Construction lines -->
+	<g stroke="url(#loading-fade)" stroke-width="1.55" opacity=".36">
+		<path d="M-19 0H236M-32 148L84-52.9M-31 49.6L100.9 278M139-47.7L244 134.2M-35 195.9H260" />
+		<path stroke="url(#loading-tip-fade)" d="M72 125.2L279.4 274M215.4 47L236.8 280" />
+		<path d="M23 20H202M11 175.9H186M30-26L140.3 165M21.9 0L128.7 185" opacity=".66" />
+		<path d="M-21 216.1H265M-49 240H279" opacity=".85" />
+	</g>
+
+	<!-- Pencil outline -->
+	<g stroke="#888" stroke-width="1.7">
+		<use href="#loading-pencil" transform="translate(-2 1.7) skewX(.85)" opacity=".52" />
+		<use href="#loading-pencil" transform="translate(2 -2) rotate(.8 110 115)" opacity=".3" />
+		<use href="#loading-pencil" />
+	</g>
+
+	<g clip-path="url(#loading-clip)" stroke-linecap="round" stroke-linejoin="round">
+		<!-- Offset the repeat so the widest stroke misses the zigzag. -->
+		<g id="loading-hatching" opacity=".55" transform="translate(0 21)">
+			<g id="hatch-row">
+				<path stroke-width="4.2" opacity=".91" d="M-2 53Q51 8 116-41T235-139" />
+				<path stroke-width="4.8" opacity=".94" d="M-2 64Q57.2 16.8 118-33.8T235-129" />
+				<path stroke-width="3.9" opacity=".85" d="M-2 74Q55 27 119-23T235-118" />
+				<path stroke-width="4.5" opacity=".96" d="M-2 84Q61 36 118-13T235-108" />
+				<path stroke-width="5" opacity=".83" d="M-2 95Q64 40 117-2T235-98" />
+				<path stroke-width="4.3" opacity=".9" d="M-2 105Q53 59 118 9T235-87" />
+			</g>
+			<use href="#hatch-row" y="-62" />
+			<use href="#hatch-row" y="62" />
+			<use href="#hatch-row" y="124" />
+			<use href="#hatch-row" y="186" />
+			<use href="#hatch-row" y="248" />
+			<use href="#hatch-row" y="310" />
+		</g>
+
+		<!-- The editor inserts the contents of graphite-loading-strokes.svg here during a download. -->
+		<g data-loading-strokes="" />
+	</g>
+
+	<g id="loading-traces" stroke-linecap="round">
+		<g style="--delay: -0.675s">
+			<use href="#loading-top" style="--length: 300px" stroke-width="2.1" opacity=".4" />
+			<use href="#loading-top" style="--length: 205px" stroke-width="3" opacity=".75" />
+			<use href="#loading-top" style="--length: 103px" stroke-width="3.8" />
+		</g>
+		<g style="--delay: -0.975s">
+			<use href="#loading-side" style="--length: 290px" stroke-width="2" opacity=".4" />
+			<use href="#loading-side" style="--length: 182px" stroke-width="3" opacity=".75" />
+			<use href="#loading-side" style="--length: 91px" stroke-width="3.6" />
+		</g>
+		<g style="--delay: -2.125s">
+			<use href="#loading-tip" style="--length: 273px" stroke-width="2" opacity=".4" />
+			<use href="#loading-tip" style="--length: 161px" stroke-width="2.9" opacity=".75" />
+			<use href="#loading-tip" style="--length: 82px" stroke-width="3.3" />
+		</g>
+	</g>
+</svg>
