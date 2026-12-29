@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+	<title>Graphite Document</title>
+	<defs>
+		<linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="50.8" y1="4" x2="64" y2="124">
+			<stop offset="0%" stop-color="#fff9ee" />
+			<stop offset="50%" stop-color="#fffdf9" />
+			<stop offset="100%" stop-color="#f1f8ff" />
+		</linearGradient>
+		<linearGradient id="middle" href="#paper">
+			<stop offset="0%" stop-color="#b3d9e8" />
+			<stop offset="52%" stop-color="#b2dff3" />
+			<stop offset="100%" stop-color="#93d8fa" />
+		</linearGradient>
+		<linearGradient id="base" href="#paper">
+			<stop offset="0%" stop-color="#7bb8e9" />
+			<stop offset="58%" stop-color="#77b6e9" />
+			<stop offset="100%" stop-color="#5aa9e9" />
+		</linearGradient>
+		<linearGradient id="fold" x2="0" y2="1">
+			<stop offset="0%" stop-color="#ffffff" />
+			<stop offset="100%" stop-color="#d4eafd" />
+		</linearGradient>
+		<path id="page" d="M 30 4 H 88 L 108 24 V 114 Q 108 124 98 124 H 30 Q 20 124 20 114 V 14 Q 20 4 30 4 Z" />
+		<clipPath id="page-clip">
+			<use href="#page" />
+		</clipPath>
+	</defs>
+	<g clip-path="url(#page-clip)">
+		<rect width="128" height="128" fill="url(#paper)" />
+		<path fill="url(#middle)" d="M 8.48 72.56 C 34.46 106.5 89.78 78.42 114.08 42.81 V 132 H 0 Z" />
+		<path fill="url(#base)" d="M 8.9 107.76 C 16.19 103.55 23.57 101.56 30.93 100.61 C 47.36 98.5 63.66 101.59 78.47 96.76 C 91.34 92.57 103.08 83.45 112.83 62.08 V 132 H 0 Z" />
+	</g>
+	<g stroke="#6589a9" stroke-width="8" stroke-linejoin="round">
+		<path fill="url(#fold)" d="M 88 4 V 19 Q 88 24 93 24 H 108" />
+		<use href="#page" fill="none" />
+	</g>
+	<g id="pencil">
+		<path fill="#f1decd" d="M 93.89 55.07 L 79.37 29.93 C 78.76 29 77.75 28.42 76.65 28.35 H 47.61 C 46.51 28.42 45.5 29 44.89 29.93 L 30.37 55.07 C 29.87 56.06 29.87 57.22 30.37 58.21 L 44.89 83.36 C 45.5 84.29 46.51 84.87 47.61 84.93 H 76.65 C 77.75 84.87 78.76 84.29 79.37 83.36 L 93.89 58.21 C 94.38 57.22 94.38 56.06 93.89 55.07 Z" />
+		<path fill="#3ea8ff" d="M 83.56 35.13 L 79 27.25 H 53.64 L 75.23 64.48 L 94.26 53.68 Z" />
+		<path fill="#2180ce" d="M 68.36 43.9 L 58.75 27.25 H 45.72 L 41.71 32.82 L 63.45 70.48 L 78.76 61.91 Z" />
+		<path fill="#deba92" d="M 95.01 54.98 L 77.11 63.72 L 99.21 97.32 Z" />
+		<path fill="#d49b64" d="M 79.21 62.68 L 64.01 71.46 L 95.21 90.39 Z" />
+		<path id="outline" fill="#473a3a" d="M 102.52 96.99 L 102.5 96.76 C 102.21 93.63 98.78 56.3 98.77 56.14 C 98.7 55.2 98.42 54.28 97.96 53.45 C 97.95 53.42 97.93 53.39 97.92 53.36 L 82.9 27.33 C 81.71 25.27 79.51 24 77.12 24 H 47.13 C 44.75 24 42.55 25.27 41.35 27.33 L 26.35 53.31 C 25.16 55.37 25.16 57.91 26.35 59.98 L 41.35 85.95 C 42.54 88.02 44.74 89.29 47.13 89.29 H 77.12 C 78.41 89.28 79.67 88.89 80.74 88.18 L 93.6 97.41 C 91.28 96.68 88.88 96.25 86.45 96.13 C 80.41 95.84 62.71 96.04 42.64 97.67 C 34.4 98.34 30.51 100.3 30.96 100.68 C 32.13 101.68 33.5 102.07 40.36 102.04 C 46.47 102.02 64.25 102.68 69.62 103.01 C 73.42 103.25 77.42 103.97 80.3 104 C 83.36 103.96 86.42 103.73 89.46 103.3 C 94.04 102.67 100.11 101.4 101.51 99.71 C 102.24 99.01 102.62 98.01 102.52 96.99 Z M 46.29 32.11 C 46.85 31.26 47.78 30.72 48.79 30.66 H 75.46 C 76.47 30.72 77.39 31.25 77.95 32.1 L 89.04 51.3 C 87.38 53.04 85.93 54.97 84.74 57.06 L 76.49 57.97 L 71.56 64.67 C 69.16 64.65 66.76 64.94 64.43 65.51 L 45.72 33.1 Z M 48.79 82.62 C 47.78 82.56 46.85 82.03 46.29 81.18 L 32.96 58.09 C 32.5 57.18 32.5 56.11 32.96 55.2 L 41.87 39.77 L 61.74 74.19 C 61.98 74.59 62.3 74.95 62.68 75.23 L 72.99 82.62 Z M 87.71 84.98 L 68.41 71.13 C 70.54 70.67 72.72 70.44 74.9 70.44 L 79.82 63.75 L 88.08 62.83 C 89.16 60.94 90.45 59.18 91.92 57.57 L 94.26 81.2 C 91.49 80.9 88.84 82.43 87.71 84.98 Z" />
+		<!-- Reinforce the pencil at 16 px. -->
+		<use href="#outline" stroke="#473a3a" stroke-width="1.18" stroke-linejoin="round" />
+	</g>
+</svg>

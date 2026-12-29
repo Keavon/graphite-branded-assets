@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 240 240">
+	<title>Graphite Background</title>
+	<defs>
+		<linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="83.7" y1="-1" x2="120" y2="241">
+			<stop offset="0%" stop-color="#fff9ee" />
+			<stop offset="50%" stop-color="#fffdf9" />
+			<stop offset="100%" stop-color="#f1f8ff" />
+		</linearGradient>
+		<linearGradient id="middle" href="#paper">
+			<stop offset="0%" stop-color="#b3d9e8" />
+			<stop offset="52%" stop-color="#b2dff3" />
+			<stop offset="100%" stop-color="#93d8fa" />
+		</linearGradient>
+		<linearGradient id="base" href="#paper">
+			<stop offset="0%" stop-color="#7bb8e9" />
+			<stop offset="58%" stop-color="#77b6e9" />
+			<stop offset="100%" stop-color="#5aa9e9" />
+		</linearGradient>
+	</defs>
+	<rect width="240" height="240" fill="url(#paper)" />
+	<path fill="url(#middle)" d="M -4 131 C 58 212 190 145 248 60 V 246 H -4 Z" />
+	<path fill="url(#base)" d="M -3 219.79 C 13.08 210.5 29.35 205.35 45.59 202.34 C 86.15 194.82 126.47 200.67 163.02 188.76 C 193.72 178.75 221.75 157 245 106 V 248 H -3 Z" />
+</svg>
